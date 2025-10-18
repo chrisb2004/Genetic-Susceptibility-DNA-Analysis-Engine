@@ -11,21 +11,21 @@ using namespace std;
 
 class Paciente {
 private:
-    int id;
+    long long id;
     string nombre;
     string telefono;
     string correo;
     string pacienteADN;
 
 public:
-    explicit Paciente(int id = 0, const string& nombre = "", const string& telefono = "", const string& correo ="", const string& ADN = "");
+    explicit Paciente(long long id = 0, const string& nombre = "", const string& telefono = "", const string& correo ="", const string& ADN = "");
     ~Paciente();
 
     void setNombre(const string& newNombre);
     string getNombre() const;
 
-    void setId(int newId);
-    int getId() const;
+    void setId(long long newId);
+    long long getId() const;
 
     void setPacienteADN(const string& newPacienteADN);
     string getPacienteADN() const;

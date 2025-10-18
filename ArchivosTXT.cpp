@@ -6,8 +6,8 @@
 
 
 void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
-    std::ifstream archivo("pacientes.txt");
 
+    std::ifstream archivo("pacientes.txt");
     if (!archivo.is_open()) {
         ManejoExcepciones::aperutraArchivos();
     }
@@ -27,9 +27,10 @@ void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
         getline(ss, stored_cor, ',');
         getline(ss, stored_pacienteADN);
 
-        int id = stoi(stored_id);
-        auto *newPaciente = new Paciente(id, stored_name, stored_tel, stored_cor , stored_pacienteADN);
+        long long id = 0;
+        id = stoll(stored_id);
 
+        auto *newPaciente = new Paciente(id, stored_name, stored_tel, stored_cor , stored_pacienteADN);
         lista->insertarPaciente(newPaciente);
     }
 }

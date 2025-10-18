@@ -4,15 +4,15 @@
 
 #include "Paciente.h"
 
-Paciente::Paciente(int id, const string& nombre, const string& telefono, const string& correo, const string& ADN)
+Paciente::Paciente(long long id, const string& nombre, const string& telefono, const string& correo, const string& ADN)
       : id(id), nombre(nombre), telefono(telefono),correo(correo), pacienteADN(ADN){}
 Paciente::~Paciente() = default;
 
 void Paciente::setNombre(const string& newNombre) {  nombre = newNombre; }
 string Paciente::getNombre() const { return nombre; }
 
-void Paciente::setId(int newId) { id = newId; }
-int Paciente::getId() const { return id; }
+void Paciente::setId(long long newId) { id = newId; }
+long long Paciente::getId() const { return id; }
 
 void Paciente::setPacienteADN(const string& newADN) { pacienteADN = newADN; }
 string Paciente::getPacienteADN() const { return pacienteADN; }
