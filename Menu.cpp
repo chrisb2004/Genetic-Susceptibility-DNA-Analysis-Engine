@@ -14,17 +14,19 @@ Menu::~Menu() {
 
 
 void Menu::principal() {
-	cout << "----------------------------------------------------" << endl;
-	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
-	cout << "                                                    " << endl;
-	cout << "           1- Cargar Datos de pacientes             " << endl;
-	cout << "           2- Cargar Datos de enfermedades          " << endl;
-	cout << "           3- Procesar el analisis No.1             " << endl;
-	cout << "           4- Procesar el analisis No.2             " << endl;
-	cout << "           5- Procesar el analisis No.3             " << endl;
-	cout << "           6- Salir                                 " << endl;
-	cout << "                                                    " << endl;
-	cout << "----------------------------------------------------" << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "           1- Cargar Datos De Pacientes              " << endl;
+	cout << "           2- Cargar Datos De Enfermedades           " << endl;
+	cout << "           3- Mostrar Todos Los Pacientes            " << endl;
+	cout << "           4- Mostrar Todas Las Enfermedades         " << endl;
+	cout << "           5- Procesar el analisis No.1              " << endl;
+	cout << "           6- Procesar el analisis No.2              " << endl;
+	cout << "           7- Procesar el analisis No.3              " << endl;
+	cout << "           8- Salir                                  " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
 	cout << "           *Digite la opcion...";
 
 }
@@ -58,8 +60,11 @@ void Menu::app() const {
 
 			case 5: cout << "test3" <<endl;
 				break;
-
-			case 6:
+			case 6: cout << "test4" <<endl;
+				break;
+			case 7: cout << "test5" <<endl;
+				break;
+			case 8:
 				cout << "Cerrando sistema..." << endl;
 				break;
 
@@ -78,16 +83,17 @@ void Menu::ventanaCargarPacientes(AplicacionADN* Co) {
 	} catch (const exception& e) {
 		cout << "Error al cargar los pacientes: " << e.what() << endl;
 	}
-	cout << "----------------------------------------------------" << endl;
-	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
-	cout << "                                                    " << endl;
-	cout << "        DETALLE DE CARGA DE DATOS DE PACIENTES      " << endl;
-	cout << "                                                    " << endl;
-	cout << "        Archivo: pacientes.txt                      " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "        DETALLE DE CARGA DE DATOS DE PACIENTES       " << endl;
+	cout << "                                                     " << endl;
+	cout << "        Archivo: pacientes.txt                       " << endl;
 	cout << "        Registros encontrados: " << registros << endl;
-	cout << "                                                    " << endl;
-	cout << "                                                    " << endl;
-	cout << "----------------------------------------------------" << endl;
+	cout << "                                                     " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << endl;
 
 }
 
@@ -98,16 +104,17 @@ void Menu::ventanaCargaEnfermedades(AplicacionADN* Co) {
 	} catch (const exception& e) {
 		cout << "Error al cargar las enfermedades: " << e.what() << endl;
 	}
-	cout << "----------------------------------------------------" << endl;
-	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
-	cout << "                                                    " << endl;
-	cout << "        DETALLE DE CARGA DE ENFERMEDADES            " << endl;
-	cout << "                                                    " << endl;
-	cout << "        Archivo: enfermedades.txt                      " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "        DETALLE DE CARGA DE ENFERMEDADES             " << endl;
+	cout << "                                                     " << endl;
+	cout << "        Archivo: enfermedades.txt                    " << endl;
 	cout << "        Registros encontrados: " << registros << endl;
-	cout << "                                                    " << endl;
-	cout << "                                                    " << endl;
-	cout << "----------------------------------------------------" << endl;
+	cout << "                                                     " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << endl;
 }
 
 void Menu::ventanaParaEncabezadoAnalisis1(){
