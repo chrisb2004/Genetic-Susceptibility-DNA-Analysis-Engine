@@ -11,29 +11,40 @@ using namespace std;
 
 class Paciente {
 private:
-    string nombre;
     int id;
+    string nombre;
+    string telefono;
+    string correo;
     string pacienteADN;
+
 public:
-    explicit Paciente(const string& nombre = "", int id = 0, const string& ADN = "");
+    explicit Paciente(int id = 0, const string& nombre = "", const string& telefono = "", const string& correo ="", const string& ADN = "");
     ~Paciente();
 
     void setNombre(const string& newNombre);
-    [[nodiscard]] string getNombre() const;
+    string getNombre() const;
 
     void setId(int newId);
-    [[nodiscard]] int getId() const;
+    int getId() const;
 
     void setPacienteADN(const string& newPacienteADN);
-    [[nodiscard]] string getPacienteADN() const;
+    string getPacienteADN() const;
 
-    [[nodiscard]] string toString() const;
+    const string & get_telefono() const;
+    void set_telefono(const string &telefono);
+
+    const string & get_correo() const;
+    void set_correo(const string &correo);
+
+    string toString() const;
 
     friend std::ostream & operator<<(std::ostream &os, const Paciente &obj) {
         return os
-               << obj.nombre << ";"
-               << obj.id << ";"
-               << obj.pacienteADN << endl;
+                << obj.id << ","
+                << obj.nombre << ","
+                << obj.telefono << ","
+                << obj.correo << ","
+                << obj.pacienteADN << endl;
     }
 };
 
