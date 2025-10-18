@@ -26,7 +26,7 @@ public:
 
     friend std::ostream & operator<<(std::ostream &os, const Enfermedad &obj) {
         return os
-               << obj.nombre << ';'
+               << obj.nombre << ','
                << obj.enfermedadADN << std::endl;
     }
 };

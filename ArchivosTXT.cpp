@@ -19,14 +19,16 @@ Lista<Paciente>* ArchivosTXT::cargarPacientes() {
         }
 
         stringstream ss(line);
-        string stored_name, stored_id, stored_pacienteADN;
+        string stored_id, stored_name, stored_tel, stored_cor, stored_pacienteADN;
 
-        getline(ss, stored_name, ';');
-        getline(ss, stored_id, ';');
-        getline(ss, stored_pacienteADN, ';');
+        getline(ss, stored_id, ',');
+        getline(ss, stored_name, ',');
+        getline(ss, stored_tel, ',');
+        getline(ss, stored_cor, ',');
+        getline(ss, stored_pacienteADN, ',');
 
         int id = stoi(stored_id);
-        auto *newPaciente = new Paciente(stored_name, id, stored_pacienteADN);
+        auto *newPaciente = new Paciente(id, stored_name, stored_tel, stored_cor , stored_pacienteADN);
 
         tempListaPacientes->insertarPaciente(newPaciente);
     }

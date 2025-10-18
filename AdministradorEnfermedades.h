@@ -1,0 +1,44 @@
+//
+// Created by Joeda on 10/18/2025.
+//
+
+#ifndef PROYECTO_2_TEST_ADMINISTRADORENFERMEDADES_H
+#define PROYECTO_2_TEST_ADMINISTRADORENFERMEDADES_H
+#include <iostream>
+
+#include "Lista.h"
+#include "ArchivosTXT.h"
+
+template<class Enfermedad>
+class AdministradorEnfermedades {
+private:
+    Lista<::Enfermedad>* enf;
+    ArchivosTXT* archivo;
+
+public:
+    AdministradorEnfermedades() {
+        enf = new Lista<::Enfermedad>();
+        archivo = new ArchivosTXT();
+    }
+
+    ~AdministradorEnfermedades() {
+        delete enf;
+        delete archivo;
+    }
+
+    [[nodiscard]] Lista<::Enfermedad> *get_enf() const {
+        return enf;
+    }
+
+    void mostrarEnfermedades() const {
+        cout << *enf << endl;
+    }
+
+    void cargarEnfermedades() const {
+        ArchivosTXT::cargarEnfermedades();
+    }
+
+
+};
+
+#endif //PROYECTO_2_TEST_ADMINISTRADORENFERMEDADES_H
