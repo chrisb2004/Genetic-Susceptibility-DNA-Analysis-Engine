@@ -27,7 +27,7 @@ void Menu::principal() {
 	cout << "           8- Salir                                  " << endl;
 	cout << "                                                     " << endl;
 	cout << "-----------------------------------------------------" << endl;
-	cout << "           *Digite la opcion...";
+	cout << "           *Digite la opcion: ";
 
 }
 
