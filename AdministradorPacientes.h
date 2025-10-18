@@ -27,7 +27,7 @@ public:
         delete archivo;
     }
 
-    [[nodiscard]] Lista<::Paciente> *get_enf() const {
+    [[nodiscard]] Lista<::Paciente> *get_pac() const {
         return pac;
     }
 
