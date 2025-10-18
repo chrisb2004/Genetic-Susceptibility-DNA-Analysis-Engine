@@ -7,6 +7,7 @@
 
 #include "Nodo.h"
 #include "ManejoExcepciones.h"
+#include "Iterador.h"
 
 template<typename Tipo>
 class Lista {
@@ -45,6 +46,8 @@ public:
         ultimo = aux;
     }
 
+    [[nodiscard]] Iterador<Tipo> crearIterador() const { return Iterador<Tipo>(primero); }
+
     void insertarPaciente(Paciente *obj);
 
     friend ostream & operator<<(ostream& os, Lista& obj) {
@@ -67,25 +70,25 @@ public:
 
 template<>
 inline void Lista<Paciente>::insertarPaciente(Paciente *obj) {
-    Nodo<Paciente> *tempNodo;
-
     if (primero == nullptr) {
-        tempNodo = new Nodo(obj);
-        primero = tempNodo;
+        auto *nuevo = new Nodo(obj);
+        primero = nuevo;
         ultimo = primero;
         return;
     }
-    tempNodo = primero;
-    while (tempNodo != nullptr) {
-        if (tempNodo->getPacienteId() == obj->getId()) {
+
+    Iterador<Paciente> it = this->crearIterador();
+
+    while (it.tieneSiguiente()) {
+        Paciente* existente = it.siguiente();
+        if (existente->getId() == obj->getId()) {
             ManejoExcepciones::pacienteYaExistente();
         }
-        tempNodo = tempNodo->getSiguienteNodo();
     }
-    tempNodo = new Nodo(obj);
-    ultimo->setSiguienteNodo(tempNodo);
-    tempNodo->setNodoAnterior(ultimo);
-    ultimo = tempNodo;
+    auto* nuevo = new Nodo(obj);
+    ultimo->setSiguienteNodo(nuevo);
+    nuevo->setNodoAnterior(ultimo);
+    ultimo = nuevo;
 }
 
 #endif //PROYECTO_2_TEST_LISTA_H

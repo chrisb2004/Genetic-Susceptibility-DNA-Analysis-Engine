@@ -10,6 +10,7 @@ class ManejoExcepciones {
 public:
     static void pacienteYaExistente();
     static void aperutraArchivos();
+    static void noRestanElementos();
 };
 
 

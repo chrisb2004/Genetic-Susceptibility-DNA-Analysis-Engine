@@ -1,0 +1,13 @@
+//
+// Created by Joeda on 10/18/2025.
+//
+
+#include "AplicacionADN.h"
+
+AplicacionADN::AplicacionADN() {
+    enfermedades = new AdministradorEnfermedades<Enfermedad>();
+    pacientes = new AdministradorPacientes<Paciente>();
+    archivos = new ArchivosTXT();
+}
+
+AdministradorEnfermedades<Enfermedad> *getEnfermedades() {}

@@ -14,8 +14,11 @@ add_executable(Proyecto_2_test main.cpp
         Enfermedad.h
         ManejoExcepciones.cpp
         ManejoExcepciones.h
-        InterfazUsuario.cpp
-        InterfazUsuario.h
+        Menu.cpp
+        Menu.h
         AdministradorPacientes.h
         AdministradorEnfermedades.h
+        AplicacionADN.cpp
+        AplicacionADN.h
+        Iterador.h
 )

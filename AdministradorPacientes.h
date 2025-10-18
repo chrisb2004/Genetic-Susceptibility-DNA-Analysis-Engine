@@ -11,18 +11,18 @@
 #include "ArchivosTXT.h"
 
 template<class Paciente>
-class AdministradorEnfermedades {
+class AdministradorPacientes {
 private:
     Lista<::Paciente>* pac;
     ArchivosTXT* archivo;
 
 public:
-    AdministradorEnfermedades() {
+    AdministradorPacientes() {
         pac = new Lista<::Paciente>();
         archivo = new ArchivosTXT();
     }
 
-    ~AdministradorEnfermedades() {
+    ~AdministradorPacientes() {
         delete pac;
         delete archivo;
     }
@@ -31,11 +31,11 @@ public:
         return pac;
     }
 
-    void mostrarEnfermedades() const {
+    void mostrarPacientes() const {
         cout << *pac << endl;
     }
 
-    void cargarEnfermedades() const {
+    void cargarPacientes() const {
         ArchivosTXT::cargarPacientes();
     }
 

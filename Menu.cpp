@@ -2,10 +2,9 @@
 // Created by Joeda on 10/18/2025.
 //
 
-#include "InterfazUsuario.h"
+#include "Menu.h"
 
-int InterfazUsuario::menu() {
-	int op;
+void Menu::principal() {
 	system("cls");
 	cout << "------ Creacion de una Aplicacion ADN-----" << endl;
 	cout << "                                          " << endl;
@@ -18,19 +17,68 @@ int InterfazUsuario::menu() {
 	cout << "   6- Salir                               " << endl;
 	cout << "------------------------------------------" << endl;
 	cout << "Digite la opcion...";
-	cin >> op;
-	return op;
+
 }
 
-void InterfazUsuario::ventanaCargarPacientes(AplicacionADN* Co) {
+void Menu::app() {
+	int opcion;
+
+	do {
+		principal();
+		try {
+			string input;
+			getline(cin, input);
+			opcion = stoi(input);
+		} catch (const exception&) {
+			cout << "Opcion incorrecta. Por favor vuelva a intentar." << endl;
+			continue;
+		}
+
+		switch(opcion) {
+			case 1: ;
+				break;
+
+			case 2: ;
+				break;
+
+			case 3: ;
+				break;
+
+			case 4: try {
+				;
+			} catch (const exception& e) {
+				cout << "Error al guardar los clientes: " << e.what() << endl;
+			}
+				break;
+
+			case 5: try {
+				;
+			} catch (const exception& e) {
+				cout << "Error al cargar los clientes: " << e.what() << endl;
+			}
+				break;
+
+			case 6:
+				cout << "Cerrando sistema..." << endl;
+				break;
+
+			default:
+				cout << "Opcion no existe. Intente nuevamente." << endl;
+				break;
+		}
+
+	} while (opcion != 6);
+}
+
+void Menu::ventanaCargarPacientes(AplicacionADN* Co) {
 	 //..
 }
 
-void InterfazUsuario::ventanaCargaEnfermedades(AplicacionADN* Co) {
+void Menu::ventanaCargaEnfermedades(AplicacionADN* Co) {
 	//...
 }
 
-void InterfazUsuario::ventanaParaEncabezadoAnalisis1(){
+void Menu::ventanaParaEncabezadoAnalisis1(){
     cout << "----------------------------------------------" << endl;
     cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
     cout << "----------------ANALISIS NO.1-----------------" << endl;
@@ -42,7 +90,7 @@ void InterfazUsuario::ventanaParaEncabezadoAnalisis1(){
 }
 
 
-void InterfazUsuario::ventanaParaEncabezadoAnalisis2(){
+void Menu::ventanaParaEncabezadoAnalisis2(){
    cout << "----------------------------------------------" << endl;
    cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
    cout << "----------------ANALISIS NO.2-----------------" << endl;
@@ -52,7 +100,7 @@ void InterfazUsuario::ventanaParaEncabezadoAnalisis2(){
    cout << endl;
 }
 
-void InterfazUsuario::ventanaParaEncabezadoAnalisis3() {
+void Menu::ventanaParaEncabezadoAnalisis3() {
 	cout << "----------------------------------------------" << endl;
 	cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
 	cout << "----------------ANALISIS NO.3-----------------" << endl;
