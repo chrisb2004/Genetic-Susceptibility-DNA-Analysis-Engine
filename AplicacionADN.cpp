@@ -10,6 +10,9 @@ AplicacionADN::AplicacionADN() {
     archivos = new ArchivosTXT();
 }
 
+AplicacionADN::~AplicacionADN() = default;
+
+
 void AplicacionADN::cargarEnfermedades() const {
     enfermedades->cargarEnfermedades();
 }
@@ -18,3 +21,10 @@ void AplicacionADN::cargarPacientes() const {
     pacientes->cargarPacientes();
 }
 
+void AplicacionADN::mostrarPacientes() const {
+    pacientes->mostrarPacientes();
+}
+
+void AplicacionADN::mostrarEnfermedades() const {
+    enfermedades->mostrarEnfermedades();
+}

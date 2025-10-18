@@ -15,9 +15,10 @@ private:
     AplicacionADN aplicacion;
 
 public:
+    virtual ~Menu();
     static void principal();
-    void app();
-    void ventanaCargarPacientes(AplicacionADN*);
+    void app() const;
+    static void ventanaCargarPacientes(AplicacionADN*);
     void ventanaCargaEnfermedades(AplicacionADN*);
     void ventanaParaEncabezadoAnalisis1();
     void ventanaParaEncabezadoAnalisis2();

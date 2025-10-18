@@ -4,8 +4,10 @@
 
 #include "Menu.h"
 
+Menu::~Menu() = default;
+
+
 void Menu::principal() {
-	system("cls");
 	cout << "----------------------------------------------------" << endl;
 	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
 	cout << "                                                    " << endl;
@@ -21,7 +23,7 @@ void Menu::principal() {
 
 }
 
-void Menu::app() {
+void Menu::app() const {
 	int opcion;
 
 	do {
@@ -50,13 +52,13 @@ void Menu::app() {
 			}
 				break;
 
-			case 3: ;
+			case 3: aplicacion.mostrarPacientes();
 				break;
 
-			case 4:
+			case 4: aplicacion.mostrarEnfermedades();
 				break;
 
-			case 5:
+			case 5: cout << "test3" <<endl;
 				break;
 
 			case 6:

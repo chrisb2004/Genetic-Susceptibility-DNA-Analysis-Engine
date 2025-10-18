@@ -1,17 +1,11 @@
-#include "Lista.h"
-#include "Enfermedad.h"
-#include "ArchivosTXT.h"
+#include "Menu.h"
+
 #include <iostream>
 using namespace std;
 
 int  main() {
-    auto *lista = ArchivosTXT::cargarPacientes();
-    auto *enfermedades = ArchivosTXT::cargarEnfermedades();
+    const Menu run;
+    run.app();
 
-    cout << *lista;
-    cout << *enfermedades;
-
-    delete lista;
-    delete enfermedades;
     return 0;
 }

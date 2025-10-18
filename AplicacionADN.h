@@ -22,11 +22,13 @@ public:
     virtual ~AplicacionADN();
     void cargarPacientes() const;
     void cargarEnfermedades() const;
-    void reporte(IReporte*);
+    /*void reporte(IReporte*);
     int recuperaPacientes(ifstream&);
     int recuperaEnfermedades(ifstream&);
     Paciente* recuperaPaciente(istream&);
-    Enfermedad* recuperaEnfermedad(istream&);
+    Enfermedad* recuperaEnfermedad(istream&);*/
+    void mostrarPacientes() const;
+    void mostrarEnfermedades() const;
 
 
 };

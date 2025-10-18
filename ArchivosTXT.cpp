@@ -6,7 +6,7 @@
 
 
 void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
-    std::ifstream archivo("Pacientes.txt");
+    std::ifstream archivo("pacientes.txt");
 
     if (!archivo.is_open()) {
         ManejoExcepciones::aperutraArchivos();
@@ -36,7 +36,7 @@ void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
 
 
 void ArchivosTXT:: cargarEnfermedades(Lista<Enfermedad>* lista) {
-    std::ifstream archivo("Enfermedades.txt");
+    std::ifstream archivo("enfermedades.txt");
 
     if (!archivo.is_open()) {
         ManejoExcepciones::aperutraArchivos();
