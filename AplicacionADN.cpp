@@ -10,4 +10,11 @@ AplicacionADN::AplicacionADN() {
     archivos = new ArchivosTXT();
 }
 
+void AplicacionADN::cargarEnfermedades() const {
+    enfermedades->cargarEnfermedades();
+}
+
+void AplicacionADN::cargarPacientes() const {
+    pacientes->cargarPacientes();
+}
 

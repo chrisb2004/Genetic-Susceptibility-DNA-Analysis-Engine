@@ -4,8 +4,8 @@
 
 #include "ArchivosTXT.h"
 
-Lista<Paciente>* ArchivosTXT::cargarPacientes() {
-    auto *tempListaPacientes = new Lista<Paciente>();
+
+void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
     std::ifstream archivo("Pacientes.txt");
 
     if (!archivo.is_open()) {
@@ -25,18 +25,17 @@ Lista<Paciente>* ArchivosTXT::cargarPacientes() {
         getline(ss, stored_name, ',');
         getline(ss, stored_tel, ',');
         getline(ss, stored_cor, ',');
-        getline(ss, stored_pacienteADN, ',');
+        getline(ss, stored_pacienteADN);
 
         int id = stoi(stored_id);
         auto *newPaciente = new Paciente(id, stored_name, stored_tel, stored_cor , stored_pacienteADN);
 
-        tempListaPacientes->insertarPaciente(newPaciente);
+        lista->insertarPaciente(newPaciente);
     }
-    return tempListaPacientes;
 }
 
-Lista<Enfermedad>* ArchivosTXT::cargarEnfermedades() {
-    auto *tempListaEnfermedades = new Lista<Enfermedad>();
+
+void ArchivosTXT:: cargarEnfermedades(Lista<Enfermedad>* lista) {
     std::ifstream archivo("Enfermedades.txt");
 
     if (!archivo.is_open()) {
@@ -52,13 +51,12 @@ Lista<Enfermedad>* ArchivosTXT::cargarEnfermedades() {
         stringstream ss(line);
         string stored_name, stored_enfermedadADN;
 
-        getline(ss, stored_name, ';');
-        getline(ss, stored_enfermedadADN, ';');
+        getline(ss, stored_name, ',');
+        getline(ss, stored_enfermedadADN);
 
         auto *newEnfermedad = new Enfermedad(stored_name,stored_enfermedadADN);
 
-        tempListaEnfermedades->insertarObjeto(newEnfermedad);
+        lista->insertarObjeto(newEnfermedad);
     }
-    return tempListaEnfermedades;
 }
 

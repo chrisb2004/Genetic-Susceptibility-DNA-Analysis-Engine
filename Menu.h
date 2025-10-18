@@ -11,6 +11,9 @@
 using namespace std;
 
 class Menu {
+private:
+    AplicacionADN aplicacion;
+
 public:
     static void principal();
     void app();

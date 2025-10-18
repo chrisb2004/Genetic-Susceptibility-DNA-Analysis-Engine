@@ -35,7 +35,7 @@ public:
     }
 
     void cargarEnfermedades() const {
-        ArchivosTXT::cargarEnfermedades();
+        ArchivosTXT::cargarEnfermedades(enf);
     }
 
 

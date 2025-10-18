@@ -13,8 +13,9 @@
 
 class ArchivosTXT {
 public:
-    static Lista<Paciente>* cargarPacientes();
-    static Lista<Enfermedad>* cargarEnfermedades();
+    static void cargarPacientes(Lista<Paciente> *lista);
+    static void cargarEnfermedades(Lista<Enfermedad> *lista);
+
 };
 
 #endif //PROYECTO_2_TEST_ARCHIVOSTXT_H

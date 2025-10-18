@@ -6,17 +6,18 @@
 
 void Menu::principal() {
 	system("cls");
-	cout << "------ Creacion de una Aplicacion ADN-----" << endl;
-	cout << "                                          " << endl;
-	cout << "-------------------MENU-------------------" << endl;
-	cout << "   1- Cargar Datos de pacientes           " << endl;
-	cout << "   2- Cargar Datos de enfermedades        " << endl;
-	cout << "   3- Procesar el analisis No.1           " << endl;
-	cout << "   4- Procesar el analisis No.2           " << endl;
-	cout << "   5- Procesar el analisis No.3           " << endl;
-	cout << "   6- Salir                               " << endl;
-	cout << "------------------------------------------" << endl;
-	cout << "Digite la opcion...";
+	cout << "----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
+	cout << "                                                    " << endl;
+	cout << "           1- Cargar Datos de pacientes             " << endl;
+	cout << "           2- Cargar Datos de enfermedades          " << endl;
+	cout << "           3- Procesar el analisis No.1             " << endl;
+	cout << "           4- Procesar el analisis No.2             " << endl;
+	cout << "           5- Procesar el analisis No.3             " << endl;
+	cout << "           6- Salir                                 " << endl;
+	cout << "                                                    " << endl;
+	cout << "----------------------------------------------------" << endl;
+	cout << "           *Digite la opcion...";
 
 }
 
@@ -35,27 +36,27 @@ void Menu::app() {
 		}
 
 		switch(opcion) {
-			case 1: ;
+			case 1: try {
+				aplicacion.cargarPacientes();
+			} catch (const exception& e) {
+				cout << "Error al cargar los pacientes: " << e.what() << endl;
+			}
 				break;
 
-			case 2: ;
+			case 2: try {
+				aplicacion.cargarEnfermedades();
+			} catch (const exception& e) {
+				cout << "Error al cargar las enfermedades: " << e.what() << endl;
+			}
 				break;
 
 			case 3: ;
 				break;
 
-			case 4: try {
-				;
-			} catch (const exception& e) {
-				cout << "Error al guardar los clientes: " << e.what() << endl;
-			}
+			case 4:
 				break;
 
-			case 5: try {
-				;
-			} catch (const exception& e) {
-				cout << "Error al cargar los clientes: " << e.what() << endl;
-			}
+			case 5:
 				break;
 
 			case 6:
@@ -71,7 +72,18 @@ void Menu::app() {
 }
 
 void Menu::ventanaCargarPacientes(AplicacionADN* Co) {
-	 //..
+	cout << "----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
+	cout << "                                                    " << endl;
+	cout << "        DETALLE DE CARGA DE DATOS DE PACIENTES      " << endl;
+	cout << "                                                    " << endl;
+	cout << "           Archivo: pacientes.txt                   " << endl;
+	cout << "           4- Procesar el analisis No.2             " << endl;
+	cout << "           5- Procesar el analisis No.3             " << endl;
+	cout << "           6- Salir                                 " << endl;
+	cout << "                                                    " << endl;
+	cout << "----------------------------------------------------" << endl;
+
 }
 
 void Menu::ventanaCargaEnfermedades(AplicacionADN* Co) {

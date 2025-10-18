@@ -36,7 +36,7 @@ public:
     }
 
     void cargarPacientes() const {
-        ArchivosTXT::cargarPacientes();
+        ArchivosTXT::cargarPacientes(pac);
     }
 
 
