@@ -10,4 +10,4 @@ AplicacionADN::AplicacionADN() {
     archivos = new ArchivosTXT();
 }
 
-AdministradorEnfermedades<Enfermedad> *getEnfermedades() {}
+

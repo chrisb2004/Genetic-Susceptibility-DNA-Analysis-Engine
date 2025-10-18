@@ -20,14 +20,14 @@ private:
 public:
     AplicacionADN();
     virtual ~AplicacionADN();
-    AdministradorPacientes<Paciente>* getContenPacientes();
-    AdministradorEnfermedades<Enfermedad>* getContenEnfermedades();
     int cargarPacientes();
     int cargarEnfermedades();
     void reporte(IReporte*);
-    // No necesarios para el examen..
-    void verPacientesEnPantalla();
-    void verEnfermedadesEnPantalla();
+    int recuperaEnfermedades(ifstream&);
+    int recuperaPacientes(ifstream&);
+    Paciente* recuperaPaciente(istream&);
+    Enfermedad* recuperaEnfermedad(istream&);
+
 
 };
 
