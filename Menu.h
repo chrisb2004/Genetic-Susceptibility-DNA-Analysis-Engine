@@ -12,14 +12,15 @@ using namespace std;
 
 class Menu {
 private:
-    AplicacionADN aplicacion;
+    AplicacionADN *aplicacion;
 
 public:
+    Menu();
     virtual ~Menu();
     static void principal();
     void app() const;
     static void ventanaCargarPacientes(AplicacionADN*);
-    void ventanaCargaEnfermedades(AplicacionADN*);
+    static void ventanaCargaEnfermedades(AplicacionADN*);
     void ventanaParaEncabezadoAnalisis1();
     void ventanaParaEncabezadoAnalisis2();
     void ventanaParaEncabezadoAnalisis3();

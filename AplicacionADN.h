@@ -20,8 +20,8 @@ private:
 public:
     AplicacionADN();
     virtual ~AplicacionADN();
-    void cargarPacientes() const;
-    void cargarEnfermedades() const;
+    int cargarPacientes() const;
+    int cargarEnfermedades() const;
     /*void reporte(IReporte*);
     int recuperaPacientes(ifstream&);
     int recuperaEnfermedades(ifstream&);

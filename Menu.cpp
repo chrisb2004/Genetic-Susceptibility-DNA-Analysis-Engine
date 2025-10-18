@@ -4,7 +4,13 @@
 
 #include "Menu.h"
 
-Menu::~Menu() = default;
+Menu::Menu() {
+	aplicacion = new AplicacionADN();
+}
+
+Menu::~Menu() {
+	delete aplicacion;
+}
 
 
 void Menu::principal() {
@@ -38,24 +44,16 @@ void Menu::app() const {
 		}
 
 		switch(opcion) {
-			case 1: try {
-				aplicacion.cargarPacientes();
-			} catch (const exception& e) {
-				cout << "Error al cargar los pacientes: " << e.what() << endl;
-			}
+			case 1: ventanaCargarPacientes(aplicacion);
 				break;
 
-			case 2: try {
-				aplicacion.cargarEnfermedades();
-			} catch (const exception& e) {
-				cout << "Error al cargar las enfermedades: " << e.what() << endl;
-			}
+			case 2: ventanaCargaEnfermedades(aplicacion);
 				break;
 
-			case 3: aplicacion.mostrarPacientes();
+			case 3: aplicacion->mostrarPacientes();
 				break;
 
-			case 4: aplicacion.mostrarEnfermedades();
+			case 4: aplicacion->mostrarEnfermedades();
 				break;
 
 			case 5: cout << "test3" <<endl;
@@ -74,22 +72,42 @@ void Menu::app() const {
 }
 
 void Menu::ventanaCargarPacientes(AplicacionADN* Co) {
+	int registros = 0;
+	try {
+		registros = Co->cargarPacientes();
+	} catch (const exception& e) {
+		cout << "Error al cargar los pacientes: " << e.what() << endl;
+	}
 	cout << "----------------------------------------------------" << endl;
 	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
 	cout << "                                                    " << endl;
 	cout << "        DETALLE DE CARGA DE DATOS DE PACIENTES      " << endl;
 	cout << "                                                    " << endl;
-	cout << "           Archivo: pacientes.txt                   " << endl;
-	cout << "           4- Procesar el analisis No.2             " << endl;
-	cout << "           5- Procesar el analisis No.3             " << endl;
-	cout << "           6- Salir                                 " << endl;
+	cout << "        Archivo: pacientes.txt                      " << endl;
+	cout << "        Registros encontrados: " << registros << endl;
+	cout << "                                                    " << endl;
 	cout << "                                                    " << endl;
 	cout << "----------------------------------------------------" << endl;
 
 }
 
 void Menu::ventanaCargaEnfermedades(AplicacionADN* Co) {
-	//...
+	int registros = 0;
+	try {
+		registros = Co->cargarEnfermedades();
+	} catch (const exception& e) {
+		cout << "Error al cargar las enfermedades: " << e.what() << endl;
+	}
+	cout << "----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES-----" << endl;
+	cout << "                                                    " << endl;
+	cout << "        DETALLE DE CARGA DE ENFERMEDADES            " << endl;
+	cout << "                                                    " << endl;
+	cout << "        Archivo: enfermedades.txt                      " << endl;
+	cout << "        Registros encontrados: " << registros << endl;
+	cout << "                                                    " << endl;
+	cout << "                                                    " << endl;
+	cout << "----------------------------------------------------" << endl;
 }
 
 void Menu::ventanaParaEncabezadoAnalisis1(){

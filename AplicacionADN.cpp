@@ -13,12 +13,14 @@ AplicacionADN::AplicacionADN() {
 AplicacionADN::~AplicacionADN() = default;
 
 
-void AplicacionADN::cargarEnfermedades() const {
-    enfermedades->cargarEnfermedades();
+int AplicacionADN::cargarEnfermedades() const {
+    int cont = enfermedades->cargarEnfermedades();
+    return cont;
 }
 
-void AplicacionADN::cargarPacientes() const {
-    pacientes->cargarPacientes();
+int AplicacionADN::cargarPacientes() const {
+    int cont = pacientes->cargarPacientes();
+    return cont;
 }
 
 void AplicacionADN::mostrarPacientes() const {

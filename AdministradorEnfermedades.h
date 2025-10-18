@@ -34,8 +34,9 @@ public:
         cout << *enf << endl;
     }
 
-    void cargarEnfermedades() const {
-        ArchivosTXT::cargarEnfermedades(enf);
+    int cargarEnfermedades() {
+        int contador = archivo->cargarEnfermedades(enf);
+        return contador;
     }
 
 

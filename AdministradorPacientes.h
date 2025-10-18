@@ -35,8 +35,9 @@ public:
         cout << *pac << endl;
     }
 
-    void cargarPacientes() const {
-        ArchivosTXT::cargarPacientes(pac);
+    int cargarPacientes() {
+        int contador = archivo->cargarPacientes(pac);
+        return contador;
     }
 
 

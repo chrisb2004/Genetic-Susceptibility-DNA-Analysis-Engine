@@ -5,7 +5,8 @@
 #include "ArchivosTXT.h"
 
 
-void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
+int ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
+    int contador = 0;
 
     std::ifstream archivo("pacientes.txt");
     if (!archivo.is_open()) {
@@ -32,11 +33,16 @@ void ArchivosTXT::cargarPacientes(Lista<Paciente>* lista) {
 
         auto *newPaciente = new Paciente(id, stored_name, stored_tel, stored_cor , stored_pacienteADN);
         lista->insertarPaciente(newPaciente);
+
+        contador++;
     }
+    return contador;
 }
 
 
-void ArchivosTXT:: cargarEnfermedades(Lista<Enfermedad>* lista) {
+int ArchivosTXT:: cargarEnfermedades(Lista<Enfermedad>* lista) {
+    int contador = 0;
+
     std::ifstream archivo("enfermedades.txt");
 
     if (!archivo.is_open()) {
@@ -56,8 +62,10 @@ void ArchivosTXT:: cargarEnfermedades(Lista<Enfermedad>* lista) {
         getline(ss, stored_enfermedadADN);
 
         auto *newEnfermedad = new Enfermedad(stored_name,stored_enfermedadADN);
-
         lista->insertarObjeto(newEnfermedad);
+
+        contador++;
     }
+    return contador;
 }
 

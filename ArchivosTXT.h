@@ -13,8 +13,8 @@
 
 class ArchivosTXT {
 public:
-    static void cargarPacientes(Lista<Paciente> *lista);
-    static void cargarEnfermedades(Lista<Enfermedad> *lista);
+    int cargarPacientes(Lista<Paciente> *lista);
+    int cargarEnfermedades(Lista<Enfermedad> *lista);
 
 };
 
