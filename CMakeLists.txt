@@ -1,0 +1,17 @@
+cmake_minimum_required(VERSION 4.0)
+project(Proyecto_2_test)
+
+set(CMAKE_CXX_STANDARD 20)
+
+add_executable(Proyecto_2_test main.cpp
+        Paciente.cpp
+        Paciente.h
+        Nodo.h
+        Lista.h
+        ArchivosTXT.cpp
+        ArchivosTXT.h
+        Enfermedad.cpp
+        Enfermedad.h
+        ManejoExcepciones.cpp
+        ManejoExcepciones.h
+)
