@@ -73,7 +73,7 @@ void Menu::app() const {
 				break;
 		}
 
-	} while (opcion != 6);
+	} while (opcion != 8);
 }
 
 void Menu::ventanaCargarPacientes(AplicacionADN* Co) {
