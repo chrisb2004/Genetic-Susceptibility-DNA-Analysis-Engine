@@ -1,11 +1,12 @@
-#include "Menu.h"
+#include "AplicacionADN.h"
 
 #include <iostream>
 using namespace std;
 
 int  main() {
-    const Menu run;
-    run.app();
+
+    auto *applicacion = new AplicacionADN();
+    applicacion->app();
 
     return 0;
 }

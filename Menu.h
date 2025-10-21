@@ -5,22 +5,17 @@
 #ifndef PROYECTO_2_TEST_INTERFAZUSUARIO_H
 #define PROYECTO_2_TEST_INTERFAZUSUARIO_H
 
-#include "AplicacionADN.h"
 #include "iostream"
 
 using namespace std;
 
-class Menu {
-private:
-    AplicacionADN *aplicacion;
-
+class Menu final {
 public:
     Menu();
     virtual ~Menu();
     static void principal();
-    void app() const;
-    static void ventanaCargarPacientes(AplicacionADN*);
-    static void ventanaCargaEnfermedades(AplicacionADN*);
+    static void ventanaCargarPacientes(int reg);
+    static void ventanaCargaEnfermedades(int reg);
     void ventanaParaEncabezadoAnalisis1();
     void ventanaParaEncabezadoAnalisis2();
     void ventanaParaEncabezadoAnalisis3();
