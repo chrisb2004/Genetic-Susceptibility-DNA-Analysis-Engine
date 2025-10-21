@@ -15,7 +15,7 @@ void AplicacionADN::app() const {
     int opcion;
 
     do {
-       menu.principal();
+       Menu::principal();
         try {
             string input;
             getline(cin, input);
@@ -63,7 +63,7 @@ void AplicacionADN::cargarEnfermedades() const {
     int cont = 0;
     try {
         cont = enfermedades->cargarEnfermedades();
-        menu.ventanaCargaEnfermedades(cont);
+        Menu::ventanaCargaEnfermedades(cont);
     } catch (const exception& e) {
         cout << "Error al cargar los pacientes: " << e.what() << endl;
     }
@@ -73,7 +73,7 @@ void AplicacionADN::cargarPacientes() const {
     int cont = 0;
     try {
         cont = pacientes->cargarPacientes();
-        menu.ventanaCargarPacientes(cont);
+        Menu::ventanaCargarPacientes(cont);
     } catch (const exception& e) {
         cout << "Error al cargar los pacientes: " << e.what() << endl;
     }
