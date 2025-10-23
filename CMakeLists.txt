@@ -22,4 +22,6 @@ add_executable(Proyecto_2_test main.cpp
         AplicacionADN.h
         Iterador.h
         ArchivosTXT.cpp
+        IReporte.cpp
+        IReporte.h
 )

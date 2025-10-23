@@ -16,7 +16,7 @@ class AplicacionADN {
 private:
     AdministradorEnfermedades<Enfermedad> *enfermedades;
     AdministradorPacientes<Paciente> *pacientes;
-    ArchivosTXT *archivos;
+    ArchivosTXT archivos;
     Menu menu;
 
 public:

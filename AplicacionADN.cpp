@@ -7,7 +7,7 @@
 AplicacionADN::AplicacionADN() {
     enfermedades = new AdministradorEnfermedades<Enfermedad>();
     pacientes = new AdministradorPacientes<Paciente>();
-    archivos = new ArchivosTXT();
+    archivos = ArchivosTXT();
     menu = Menu();
 }
 
