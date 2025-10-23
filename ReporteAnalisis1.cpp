@@ -6,10 +6,9 @@
 
 void ReporteAnalisis1::analisis(Paciente *p1, AdministradorEnfermedades<Enfermedad> *ae) {
     Nodo<Enfermedad> *nodoe = ae->get_enf()->getPrimero();
+    bool EnEncontradas = false;
 
     cout << p1->getNombre() << ":" << endl;
-
-    bool EnEncontradas = false;
 
     while (nodoe != nullptr) {
         Enfermedad* enfer = nodoe->getDatos();

@@ -26,4 +26,8 @@ add_executable(Proyecto_2_test main.cpp
         IReporte.h
         ReporteAnalisis1.cpp
         ReporteAnalisis1.h
+        ReporteAnalisis2.cpp
+        ReporteAnalisis2.h
+        ReporteAnalisis3.cpp
+        ReporteAnalisis3.h
 )
