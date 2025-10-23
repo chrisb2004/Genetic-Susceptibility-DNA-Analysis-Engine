@@ -71,21 +71,25 @@ void Menu::ventanaParaEncabezadoAnalisis1(){
 
 
 void Menu::ventanaParaEncabezadoAnalisis2(){
-   cout << "----------------------------------------------" << endl;
-   cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
-   cout << "----------------ANALISIS NO.2-----------------" << endl;
-   cout << "----------------------------------------------" << endl;
-   cout << "---------BASE NITROGENADA POR PACIENTE--------" << endl;
-   cout << "----------------------------------------------" << endl;
-   cout << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "       Analisis #2                                   " << endl;
+	cout << "                                                     " << endl;
+	cout << "       BASE NITROGENADA POR PACIENTE                 " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << endl;
 }
 
 void Menu::ventanaParaEncabezadoAnalisis3() {
-	cout << "----------------------------------------------" << endl;
-	cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
-	cout << "----------------ANALISIS NO.3-----------------" << endl;
-	cout << "----------------------------------------------" << endl;
-	cout << "-----CONCORDANCIA ENFERMEDAD POR PACIENTE-----" << endl;
-	cout << "----------------------------------------------" << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "       Analisis #3                                   " << endl;
+	cout << "                                                     " << endl;
+	cout << "       CONCORDANCIA ENFERMEDAD POR PACIENTE          " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
 	cout << endl;
 }

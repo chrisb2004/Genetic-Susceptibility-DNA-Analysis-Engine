@@ -10,7 +10,9 @@
 #include "AdministradorEnfermedades.h"
 #include "Paciente.h"
 #include "Enfermedad.h"
-#include "IReporte.h"
+#include "ReporteAnalisis1.h"
+#include "ReporteAnalisis2.h"
+#include "ReporteAnalisis3.h"
 #include "Menu.h"
 
 class AplicacionADN {

@@ -4,8 +4,6 @@
 
 #include "AplicacionADN.h"
 
-#include "ReporteAnalisis1.h"
-
 AplicacionADN::AplicacionADN() {
     enfermedades = new AdministradorEnfermedades<Enfermedad>();
     pacientes = new AdministradorPacientes<Paciente>();
@@ -44,9 +42,13 @@ void AplicacionADN::app() {
                 repor = new ReporteAnalisis1();
                 reporte(repor);
                 break;
-            case 6: cout << "test4" <<endl;
+            case 6: menu.ventanaParaEncabezadoAnalisis1();
+                repor = new ReporteAnalisis2();
+                reporte(repor);
                 break;
-            case 7: cout << "test5" <<endl;
+            case 7: menu.ventanaParaEncabezadoAnalisis1();
+                repor = new ReporteAnalisis3();
+                reporte(repor);
                 break;
             case 8:
                 cout << "Cerrando sistema..." << endl;
