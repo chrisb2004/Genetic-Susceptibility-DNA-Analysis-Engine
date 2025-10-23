@@ -24,4 +24,6 @@ add_executable(Proyecto_2_test main.cpp
         ArchivosTXT.cpp
         IReporte.cpp
         IReporte.h
+        ReporteAnalisis1.cpp
+        ReporteAnalisis1.h
 )

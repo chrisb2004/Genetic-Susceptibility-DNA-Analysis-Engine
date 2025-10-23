@@ -10,14 +10,16 @@
 #include "AdministradorEnfermedades.h"
 #include "Paciente.h"
 #include "Enfermedad.h"
+#include "IReporte.h"
 #include "Menu.h"
 
 class AplicacionADN {
 private:
-    AdministradorEnfermedades<Enfermedad> *enfermedades;
-    AdministradorPacientes<Paciente> *pacientes;
+    AdministradorEnfermedades<Enfermedad>* enfermedades;
+    AdministradorPacientes<Paciente>* pacientes;
     ArchivosTXT archivos;
     Menu menu;
+    IReporte* repor;
 
 public:
     AplicacionADN();
@@ -26,9 +28,9 @@ public:
     void cargarEnfermedades() const;
     void mostrarPacientes() const;
     void mostrarEnfermedades() const;
-    void app() const;
-    /*void reporte(IReporte*);
-    int recuperaPacientes(ifstream&);
+    void app();
+    void reporte(IReporte* r1) const;
+    /*int recuperaPacientes(ifstream&);
     int recuperaEnfermedades(ifstream&);
     Paciente* recuperaPaciente(istream&);
     Enfermedad* recuperaEnfermedad(istream&);*/
