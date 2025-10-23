@@ -4,6 +4,8 @@
 
 #include "AplicacionADN.h"
 
+#include "ReporteAnalisis1.h"
+
 AplicacionADN::AplicacionADN() {
     enfermedades = new AdministradorEnfermedades<Enfermedad>();
     pacientes = new AdministradorPacientes<Paciente>();
@@ -11,7 +13,7 @@ AplicacionADN::AplicacionADN() {
     menu = Menu();
 }
 
-void AplicacionADN::app() const {
+void AplicacionADN::app() {
     int opcion;
 
     do {
@@ -38,7 +40,9 @@ void AplicacionADN::app() const {
             case 4: mostrarEnfermedades();
                 break;
 
-            case 5: cout << "test3" <<endl;
+            case 5: menu.ventanaParaEncabezadoAnalisis1();
+                repor = new ReporteAnalisis1();
+                reporte(repor);
                 break;
             case 6: cout << "test4" <<endl;
                 break;
@@ -78,6 +82,18 @@ void AplicacionADN::cargarPacientes() const {
         cout << "Error al cargar los pacientes: " << e.what() << endl;
     }
 }
+
+void AplicacionADN::reporte(IReporte *r1) const {
+
+    Nodo<Paciente>* nodop = pacientes->get_pac()->getPrimero();
+
+    while (nodop != nullptr) {
+        Paciente* p1 = nodop->getDatos();
+        r1->analisis(p1, enfermedades);
+        nodop = nodop->getSiguienteNodo();
+    }
+}
+
 
 void AplicacionADN::mostrarPacientes() const {
     pacientes->mostrarPacientes();

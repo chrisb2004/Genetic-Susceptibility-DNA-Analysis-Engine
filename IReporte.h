@@ -12,7 +12,6 @@
 class IReporte {
 public:
     virtual ~IReporte() = default;
-    virtual void ventana() = 0;
     virtual void analisis(Paciente* p1, AdministradorEnfermedades<Enfermedad>* ae) = 0;
 };
 

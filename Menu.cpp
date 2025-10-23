@@ -57,14 +57,16 @@ void Menu::ventanaCargaEnfermedades(int reg) {
 }
 
 void Menu::ventanaParaEncabezadoAnalisis1(){
-    cout << "----------------------------------------------" << endl;
-    cout << "----SISTEMA DE ANALISIS DE DATOS MOLECULAR----" << endl;
-    cout << "----------------ANALISIS NO.1-----------------" << endl;
-    cout << "-------------LISTADO DE PACIENTES-------------" << endl;
-    cout << "-------CON ENFERMEDADES SUSCEPTIBLES DE ------" << endl;
-    cout << "-----------------DESARROLLO-------------------" << endl;
-    cout << "----------------------------------------------" << endl;
-    cout << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << "------ SISTEMA DE ANALISIS DE DATOS MOLECULARES -----" << endl;
+	cout << "                                                     " << endl;
+	cout << "       Analisis #1                                   " << endl;
+	cout << "                                                     " << endl;
+	cout << "       Lista de pacientes con                        " << endl;
+	cout << "       sus enfermedades suceptibles de desarrollo    " << endl;
+	cout << "                                                     " << endl;
+	cout << "-----------------------------------------------------" << endl;
+	cout << endl;
 }
 
 
