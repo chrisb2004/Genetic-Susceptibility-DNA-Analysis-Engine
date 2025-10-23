@@ -42,11 +42,11 @@ void AplicacionADN::app() {
                 repor = new ReporteAnalisis1();
                 reporte(repor);
                 break;
-            case 6: menu.ventanaParaEncabezadoAnalisis1();
+            case 6: menu.ventanaParaEncabezadoAnalisis2();
                 repor = new ReporteAnalisis2();
                 reporte(repor);
                 break;
-            case 7: menu.ventanaParaEncabezadoAnalisis1();
+            case 7: menu.ventanaParaEncabezadoAnalisis3();
                 repor = new ReporteAnalisis3();
                 reporte(repor);
                 break;
@@ -95,7 +95,6 @@ void AplicacionADN::reporte(IReporte *r1) const {
         nodop = nodop->getSiguienteNodo();
     }
 }
-
 
 void AplicacionADN::mostrarPacientes() const {
     pacientes->mostrarPacientes();

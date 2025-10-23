@@ -3,3 +3,7 @@
 //
 
 #include "ReporteAnalisis3.h"
+
+void ReporteAnalisis3::analisis(Paciente *p1, AdministradorEnfermedades<Enfermedad> *ae) {
+
+}
