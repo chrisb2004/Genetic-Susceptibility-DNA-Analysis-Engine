@@ -5,7 +5,6 @@
 #include "ReporteAnalisis3.h"
 
 void ReporteAnalisis3::analisis(Paciente *p1, AdministradorEnfermedades<Enfermedad> *ae) {
-    static int numPaciente = 1;
     string riesgo;
     Nodo<Enfermedad>* nodoEn = ae->get_enf()->getPrimero();
     bool enEncontrada = false;
