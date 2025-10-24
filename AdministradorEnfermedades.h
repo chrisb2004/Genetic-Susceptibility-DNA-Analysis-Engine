@@ -5,7 +5,6 @@
 #ifndef PROYECTO_2_TEST_ADMINISTRADORENFERMEDADES_H
 #define PROYECTO_2_TEST_ADMINISTRADORENFERMEDADES_H
 #include <iostream>
-
 #include "Lista.h"
 #include "ArchivosTXT.h"
 
