@@ -19,12 +19,11 @@ void ReporteAnalisis2::analisis(Paciente *p1, AdministradorEnfermedades<Enfermed
     }
 
     int cant = contA + contT + contC + contG;
-
-    cout << " * " << p1->getNombre()
-    << "  A: " << (contA * 100.0 / cant) << "%, "
-    << "  T: " << (contT * 100.0 / cant) << "%, "
-    << "  C: " << (contC * 100.0 / cant) << "%, "
-    << "  G: " << (contG * 100.0 / cant) << "%, " << endl;
-
+    cout << " * " << p1->getNombre() << ":"
+    << "  A: " << (contA * 100.0 / cant) << "%,"
+    << "  T: " << (contT * 100.0 / cant) << "%,"
+    << "  C: " << (contC * 100.0 / cant) << "%,"
+    << "  G: " << (contG * 100.0 / cant) << "%," << endl;
+    cout << endl;
 
 }

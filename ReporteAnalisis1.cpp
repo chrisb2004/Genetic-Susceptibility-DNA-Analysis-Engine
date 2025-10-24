@@ -5,13 +5,13 @@
 #include "ReporteAnalisis1.h"
 
 void ReporteAnalisis1::analisis(Paciente *p1, AdministradorEnfermedades<Enfermedad> *ae) {
-    Nodo<Enfermedad> *nodoe = ae->get_enf()->getPrimero();
+    Nodo<Enfermedad> *nodoEn = ae->get_enf()->getPrimero();
     bool EnEncontradas = false;
 
     cout << p1->getNombre() << ":" << endl;
 
-    while (nodoe != nullptr) {
-        Enfermedad* enfer = nodoe->getDatos();
+    while (nodoEn != nullptr) {
+        Enfermedad* enfer = nodoEn->getDatos();
         if (enfer != nullptr) {
             if (p1->getPacienteADN().find(enfer->getEnfermedadADN()) != string::npos) {
                 if (!EnEncontradas) {
@@ -22,7 +22,7 @@ void ReporteAnalisis1::analisis(Paciente *p1, AdministradorEnfermedades<Enfermed
             }
         }
 
-        nodoe = nodoe->getSiguienteNodo();
+        nodoEn = nodoEn->getSiguienteNodo();
     }
 
     if (!EnEncontradas) {
