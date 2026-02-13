@@ -6,7 +6,7 @@
 #define PROYECTO_2_TEST_LISTA_H
 
 #include "Nodo.h"
-#include "ManejoExcepciones.h"
+#include "../manejo_excepciones/ManejoExcepciones.h"
 #include "Iterador.h"
 
 template<typename Tipo>
@@ -70,22 +70,19 @@ public:
 
 template<>
 inline void Lista<Paciente>::insertarPaciente(Paciente *obj) {
-    if (primero == nullptr) {
-        auto *nuevo = new Nodo(obj);
-        primero = nuevo;
-        ultimo = primero;
-        return;
-    }
-
-    Iterador<Paciente> it = this->crearIterador();
-
-    while (it.tieneSiguiente()) {
-        Paciente* existente = it.siguiente();
-        if (existente->getId() == obj->getId()) {
+    /* Duplicate check: traverse with raw pointer to avoid iterator side effects */
+    for (Nodo<Paciente>* n = primero; n != nullptr; n = n->getSiguienteNodo()) {
+        Paciente* existente = n->getDatos();
+        if (existente && existente->getId() == obj->getId()) {
             ManejoExcepciones::pacienteYaExistente();
         }
     }
-    auto* nuevo = new Nodo(obj);
+    auto* nuevo = new Nodo<Paciente>(obj);
+    if (primero == nullptr) {
+        primero = nuevo;
+        ultimo = nuevo;
+        return;
+    }
     ultimo->setSiguienteNodo(nuevo);
     nuevo->setNodoAnterior(ultimo);
     ultimo = nuevo;

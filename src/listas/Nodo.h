@@ -6,7 +6,7 @@
 #define PROYECTO_2_TEST_NODO_H
 
 #include <sstream>
-#include "Paciente.h"
+#include "../dominio/pacientes/Paciente.h"
 
 template <typename Tipo>
 class Nodo {
@@ -41,10 +41,10 @@ public:
         return s.str();
     }
 
-    int getPacienteId();
+    long long getPacienteId();
 };
 
 template<>
-inline int Nodo<Paciente>::getPacienteId() { return datos->getId(); }
+inline long long Nodo<Paciente>::getPacienteId() { return datos->getId(); }
 
 #endif //PROYECTO_2_TEST_NODO_H
